@@ -1,0 +1,9 @@
+# The Desktop Janitor - pinned dependencies (verified for Python 3.14)
+watchdog==6.0.0
+pydantic==2.13.4
+pydantic-settings==2.14.2
+python-dotenv==1.2.2
+ollama==0.6.2
+pypdf==6.14.2
+typer==0.26.7
+rich==15.0.0
